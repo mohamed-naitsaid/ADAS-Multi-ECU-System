@@ -74,6 +74,17 @@ In the ACC scenario, the driver target was 42 cm/s. These snapshots illustrate t
 
 System modeling, model-based ADAS design, embedded software integration, CAN communication, closed-loop calibration, bench testing and digital supervision.
 
+## Source code and technical documentation
+
+| Component | Published files |
+|---|---|
+| Front ECU | [Application source](front-ecu/Core/Src/ADAS/front_ecu.c), [hardware header](front-ecu/Core/Inc/hw.h) |
+| Powertrain ECU | [Motor, encoder and CAN integration](powertrain-ecu/Core/Src/ADAS/powertrain_ecu.c), [PI/feedforward controller](powertrain-ecu/Core/Src/ADAS/control.c), [controller interface](powertrain-ecu/Core/Inc/control.h), [hardware header](powertrain-ecu/Core/Inc/hw.h), [bench configuration](powertrain-ecu/Core/Inc/adas_config.h) |
+| MIL | [Plant calibration parameters](models/vehicle_params.m) |
+| Documentation | [CAN protocol](docs/CAN_PROTOCOL.md), [bench validation](docs/VALIDATION.md) |
+
+The firmware files above are the supplied application sources, not complete independently buildable projects. Generated model code, device libraries and other build dependencies must be supplied with their applicable redistribution permissions. The final Qt project and binary Simulink model are still pending.
+
 ## Planned repository structure
 
 ```text
