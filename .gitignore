@@ -1,0 +1,49 @@
+# Build outputs
+build/
+build-*/
+Debug/
+Release/
+CMakeFiles/
+CMakeCache.txt
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.map
+*.exe
+*.dll
+*.so
+
+# Qt and IDE local settings
+*.user
+*.user.*
+.qt/
+.qtc_clangd/
+.vscode/
+.idea/
+
+# MATLAB / Simulink caches
+slprj/
+*.slxc
+*.asv
+
+# Local logs and backups
+*.log
+*.bak*
+backup*/
+ui_backup*/
+__pycache__/
+*.pyc
+
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# OS files
+.DS_Store
+Thumbs.db
