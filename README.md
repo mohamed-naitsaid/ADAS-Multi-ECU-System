@@ -18,6 +18,12 @@ Physical multi-ECU prototype with live distance, wheel speed, adaptive cruise co
 
 Live CAN supervision showing ECU connectivity, received and transmitted frames, frame freshness and diagnostic counters. The monitor snapshot includes recorded software errors and timeout events.
 
+### Video demonstration
+
+[![Watch the physical ADAS demonstration](media/42072539-3f81-43e6-88e3-62eab346783c.jpg)](https://github.com/mohamed-naitsaid/ADAS-Multi-ECU-System/blob/main/media/ADAS_Physical_Demonstration.mp4)
+
+[**Watch the 42-second prototype demonstration**](https://github.com/mohamed-naitsaid/ADAS-Multi-ECU-System/blob/main/media/ADAS_Physical_Demonstration.mp4) — physical bench, Qt cockpit and adaptive speed control.
+
 ## Features
 
 - **ACC — Adaptive Cruise Control:** distance-based speed adaptation and preventive stopping.
@@ -97,7 +103,7 @@ docs/            # Architecture, wiring and validation notes
 media/           # Authorized demonstration media
 ```
 
-**Publication status:** Application sources for both STM32 ECUs and the final Qt CVC source snapshot are available, along with MATLAB plant parameters, technical documentation and photographs. Full independently buildable packages remain pending: authorized graphical assets, generated model code, STM32 build dependencies and the binary Simulink model. The Qt source configuration supports a 12–100 cm/s driver request and continuous bench operation with safety stops; this does not establish physical operation at 100 cm/s.
+**Publication status:** Application sources for both STM32 ECUs and the final Qt CVC source snapshot are available, along with MATLAB plant parameters, technical documentation, photographs and a demonstration video. Full independently buildable packages remain pending: authorized graphical assets, generated model code, STM32 build dependencies and the binary Simulink model. The Qt source configuration supports a 12–100 cm/s driver request and continuous bench operation with safety stops; this does not establish physical operation at 100 cm/s.
 
 ## Scope and limitations
 
