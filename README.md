@@ -80,12 +80,13 @@ System modeling, model-based ADAS design, embedded software integration, CAN com
 |---|---|
 | Front ECU | [Application source](front-ecu/Core/Src/ADAS/front_ecu.c), [hardware header](front-ecu/Core/Inc/hw.h) |
 | Powertrain ECU | [Motor, encoder and CAN integration](powertrain-ecu/Core/Src/ADAS/powertrain_ecu.c), [PI/feedforward controller](powertrain-ecu/Core/Src/ADAS/control.c), [controller interface](powertrain-ecu/Core/Inc/control.h), [hardware header](powertrain-ecu/Core/Inc/hw.h), [bench configuration](powertrain-ecu/Core/Inc/adas_config.h) |
+| CVC — Raspberry Pi 5 | [Qt application](cvc-qt/), [QML cockpit](cvc-qt/Main.qml), [C++ supervision](cvc-qt/backend/VehicleDataModel.cpp), [physical controller](cvc-qt/backend/PhysicalController.h), [build prerequisites](cvc-qt/README.md) |
 | MIL | [Plant calibration parameters](models/vehicle_params.m) |
 | Documentation | [CAN protocol](docs/CAN_PROTOCOL.md), [bench validation](docs/VALIDATION.md) |
 
-The firmware files above are the supplied application sources, not complete independently buildable projects. Generated model code, device libraries and other build dependencies must be supplied with their applicable redistribution permissions. The final Qt project and binary Simulink model are still pending.
+The firmware files above are the supplied application sources, not complete independently buildable projects. Generated model code, device libraries and other build dependencies must be supplied with their applicable redistribution permissions. The final Qt application source snapshot is available, with original graphical assets and Simulink-generated code excluded pending redistribution-rights review. The binary Simulink model has not yet been verified in the repository.
 
-## Planned repository structure
+## Repository structure
 
 ```text
 front-ecu/       # STM32 Front ECU firmware
@@ -96,7 +97,7 @@ docs/            # Architecture, wiring and validation notes
 media/           # Authorized demonstration media
 ```
 
-**Publication status:** Documentation and selected firmware sources are available. The complete buildable STM32 projects, final Qt application and binary Simulink model are still pending publication. The demonstration gallery includes photographs of the physical prototype.
+**Publication status:** Application sources for both STM32 ECUs and the final Qt CVC source snapshot are available, along with MATLAB plant parameters, technical documentation and photographs. Full independently buildable packages remain pending: authorized graphical assets, generated model code, STM32 build dependencies and the binary Simulink model. The Qt source configuration supports a 12–100 cm/s driver request and continuous bench operation with safety stops; this does not establish physical operation at 100 cm/s.
 
 ## Scope and limitations
 
