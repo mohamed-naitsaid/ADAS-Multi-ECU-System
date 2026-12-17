@@ -6,3 +6,5 @@ Photographs of the academic multi-ECU prototype and its Qt supervision interface
 - `bcfb111f-309d-497b-9eea-79df73d5fc6c.jpg` — Live CAN network monitor with Front ECU, CVC and Powertrain status and frame diagnostics.
 
 Photographs document the experimental setup; they do not establish road readiness or safety certification.
+
+- [ADAS_Physical_Demonstration.mp4](ADAS_Physical_Demonstration.mp4) — 42-second video of the physical prototype.
