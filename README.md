@@ -4,6 +4,20 @@
 
 An academic three-ECU prototype combining obstacle detection, adaptive speed control, collision warning, emergency stop logic and a digital cockpit.
 
+## Physical demonstrator
+
+### ADAS digital cockpit
+
+![Physical prototype with live ADAS digital cockpit](media/adas-cockpit-demo.jpg)
+
+Physical multi-ECU prototype with live distance, wheel speed, adaptive cruise control and target-speed supervision.
+
+### CAN network monitor
+
+![Physical prototype with live CAN network monitor](media/can-network-monitor.jpg)
+
+Live CAN supervision showing ECU connectivity, received and transmitted frames, frame freshness and diagnostic counters. The monitor snapshot includes recorded software errors and timeout events.
+
 ## Features
 
 - **ACC — Adaptive Cruise Control:** distance-based speed adaptation and preventive stopping.
@@ -71,7 +85,7 @@ docs/            # Architecture, wiring and validation notes
 media/           # Authorized demonstration media
 ```
 
-**Publication status:** Initial documentation. Final firmware, Qt application sources, models and demonstration media have not yet been uploaded.
+**Publication status:** Documentation and selected firmware sources are available. The complete buildable STM32 projects, final Qt application and binary Simulink model are still pending publication. The demonstration gallery is prepared for the accompanying photographs.
 
 ## Scope and limitations
 
