@@ -8,13 +8,13 @@ An academic three-ECU prototype combining obstacle detection, adaptive speed con
 
 ### ADAS digital cockpit
 
-![Physical prototype with live ADAS digital cockpit](media/adas-cockpit-demo.jpg)
+![Physical prototype with live ADAS digital cockpit](media/42072539-3f81-43e6-88e3-62eab346783c.jpg)
 
 Physical multi-ECU prototype with live distance, wheel speed, adaptive cruise control and target-speed supervision.
 
 ### CAN network monitor
 
-![Physical prototype with live CAN network monitor](media/can-network-monitor.jpg)
+![Physical prototype with live CAN network monitor](media/bcfb111f-309d-497b-9eea-79df73d5fc6c.jpg)
 
 Live CAN supervision showing ECU connectivity, received and transmitted frames, frame freshness and diagnostic counters. The monitor snapshot includes recorded software errors and timeout events.
 
@@ -85,7 +85,7 @@ docs/            # Architecture, wiring and validation notes
 media/           # Authorized demonstration media
 ```
 
-**Publication status:** Documentation and selected firmware sources are available. The complete buildable STM32 projects, final Qt application and binary Simulink model are still pending publication. The demonstration gallery is prepared for the accompanying photographs.
+**Publication status:** Documentation and selected firmware sources are available. The complete buildable STM32 projects, final Qt application and binary Simulink model are still pending publication. The demonstration gallery includes photographs of the physical prototype.
 
 ## Scope and limitations
 
